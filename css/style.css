@@ -62,7 +62,7 @@ p{line-height:1.55}
 .foto img{display:block;width:100%;height:auto}
 .lightbox{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:rgba(18,28,20,.94)}
 .lightbox[open]{display:grid;place-items:center}
-.lightbox img{max-width:calc(100% - 32px);max-height:calc(100% - 150px);border-radius:12px}
+.lightbox img{max-width:calc(100vw - 32px);max-height:calc(100vh - 168px);max-height:calc(100dvh - 168px);border-radius:12px}
 .lightbox button{position:absolute;width:52px;height:52px;border:0;border-radius:50%;background:var(--creme);color:var(--verde);font-size:30px;line-height:1;cursor:pointer}
 .lightbox .fechar{top:16px;right:16px}
 .lightbox .anterior{bottom:16px;left:calc(50% - 64px)}
